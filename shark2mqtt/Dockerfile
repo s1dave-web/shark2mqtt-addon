@@ -12,7 +12,7 @@ ARG SHARK2MQTT_VERSION=1.7.0
 FROM ghcr.io/camsoper/shark2mqtt:${SHARK2MQTT_VERSION}
 
 # Commit (or tag) of github.com/s1dave-web/shark2mqtt to run
-ARG SHARK2MQTT_FORK_REF=8ec771399250abc82155b471f6bb14af2474ee53
+ARG SHARK2MQTT_FORK_REF=5abde36cb1d3aa572c8f75fbff5d628197c0638a
 
 USER root
 
